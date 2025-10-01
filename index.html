@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Савальский Матвей ЛР1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>      
+    <header>
+        <h1>Магазин чего то</h1>  
+    </header> 
+    <main>
+        <section id="products" class="products-section">
+            <h2>Каталог товаров</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <h3>товар1</h3>
+                    <p>15000 руб</p>
+                    <button class="add-to-cart" data-id="1" data-name="товар1" data-price="15000">
+                        Добавить в корзину
+                    </button>
+                </div> 
+                <div class="product-card">
+                    <h3>товар2</h3>
+                    <p>45000 руб</p>
+                    <button class="add-to-cart" data-id="2" data-name="товар2" data-price  ="45000">
+                        Добавить в корзину
+                    </button>
+                </div>
+                <div class="product-card">
+                    <h3>товар3</h3>
+                    <p>3000 руб</p>
+                    <button class="add-to-cart" data-id= "3" data-name="товар3" data-price="3000">
+                        Добавить в корзину
+                    </button>
+                </div>  
+                <div class="product-card">
+                    <h3>товар4</h3>
+                    <p>25000 руб</p>
+                    <button class="add-to-cart" data-id="4" data-name="товар4" data-price= "25000">
+                        Добавить в корзину
+                    </button>
+                </div>
+                <div class="product-card">
+                    <h3>товар5</h3>
+                    <p>8000 руб</p>
+                    <button class= "add-to-cart" data-id= "5" data-name = "товар5" data-price="8000">
+                        Добавить в корзину
+                    </button>
+                </div>
+                <div class="product-card"> 
+                    <h3>товар6</h3>
+                    <p>35000 руб</p>
+                    <button class="add-to-cart" data-id ="6" data-name=  "товар6" data-price="35000">
+                        Добавить в корзину
+                    </button>
+                </div>
+            </div>
+        </section>  
+
+        <section id="cart" class="cart-section">
+            <h2>Корзина</h2>   
+            <div class="cart-items"> 
+                <p>Корзина пуста</p>
+            </div>
+            <div class="cart-total">
+                <p>Итого: <span id="total-price">0</span> руб.</p>
+                <button id="checkout-btn" class="checkout-btn">Оформить заказ</button>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Оформление заказа</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <label for= "first-name">Имя:</label>
+                    <input type="text" id="first-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="last-name">Фамилия:</label>
+                    <input type="text" id="last-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Адрес доставки:</label>
+                    <input type= "text" id = "address" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id= "phone" required>
+                </div>
+                <button type= "submit" class="submit-btn">Создать заказ</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="success-message">
+        <p>Заказ создан!</p>
+    </div>
+
+    <footer>
+        <p>2025 Савальский Матвей</p>
+    </footer>
+  
+    <script src="scripts.js"></script>
+</body> 
+</html> 
+
